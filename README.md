@@ -1,5 +1,5 @@
 <h1 align="center">Hello There, I'm J.Ξ</h1>
-<h3 align="center"><code>a creative technologist</code></h3>
+<h3 align="center"><code>creative technologist</code></h3>
 
 <p align="center">-ˋˏ ༻𖤓༺ ˎˊ-</p>
 <div align="center">
